@@ -1,38 +1,39 @@
 <environment>
     <parameter>
         <key>Browser</key>
-        <value>Chrome</value>
+        <value>Requests</value>
     </parameter>
     <parameter>
         <key>system</key>
-        <value>Window10</value>
+        <value>Windows 11</value>
     </parameter>
     <parameter>
         <key>python version</key>
-        <value>3.8.2</value>
+        <value>3.8.20</value>
     </parameter>
     <parameter>
         <key>allure version</key>
-        <value>allure-2.13.8</value>
+        <value>allure-2.46.2</value>
     </parameter>
     <parameter>
         <key>BaseUrl</key>
-        <value>https://www.baidu.com</value>
+        <value>http://47.93.148.51</value>
     </parameter>
     <parameter>
         <key>environment</key>
-        <value>生产环境</value>
+        <value>云端测试环境</value>
     </parameter>
     <parameter>
         <key>Project</key>
-        <value>xxx项目接口自动化测试</value>
+        <value>综合百货电商接口自动化</value>
     </parameter>
     <parameter>
-        <key>email</key>
-        <value>123456@163.com;7892223@qq.com;12333@163.com</value>
+        <key>测试类型</key>
+        <value>接口自动化全量回归</value>
     </parameter>
     <parameter>
         <key>author</key>
-        <value>张三</value>
+        <value>任天乐</value>
     </parameter>
 </environment>
+
