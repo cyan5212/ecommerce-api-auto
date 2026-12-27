@@ -26,7 +26,12 @@ ecommerce-api-auto/
 
 ## 快速运行
 
-1. 启动本地被测后端服务（监听 `http://127.0.0.1:8787`）；
+1. 确认 `conf/config.ini` 中的环境配置（默认指向云端测试环境 `http://124.222.88.145`，如需切换本地服务可修改 `host`）并安装依赖：
+
+```powershell
+pip install -r requirements.txt
+```
+
 2. 执行全量接口自动化用例：
 
 ```powershell
